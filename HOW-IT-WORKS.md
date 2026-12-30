@@ -37,4 +37,4 @@ Lag frames do not fall in the same places, so the version for bsnes was made by 
 
 ## An older route that is not used
 
-An earlier version jumped into sprite memory and slid through unmapped addresses to the live controller registers at `$4218`. It worked in SNESBreaker and failed in bsnes, because the emulators disagree about what unmapped addresses return. The route above needs none of that. The input files still contain a few steps that only the old route needed, such as a fight with a dog.
+An earlier version jumped into sprite memory and slid through unmapped addresses to the live controller registers at `$4218`. It worked in SNESBreaker and failed in bsnes, because the emulators disagree about what unmapped addresses return. The route above needs none of that. The input files still contain a few steps that only the old route needed, such as winning a fight with a Spiteful Crow.

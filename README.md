@@ -47,4 +47,4 @@ Each screen took about 20 minutes on our PC and should end with `CODE RAN`. Add 
 - Routine names and addresses come from the [ebsrc disassembly](https://github.com/Herringway/ebsrc).
 - Made by [hoodbroskillson](https://github.com/hoodbroskillson) with Claude Code.
 
-The code, text and input files are public domain (CC0). EarthBound belongs to Nintendo and its other rights holders; the pictures are screenshots of it. This is an unofficial fan project.
+The code, text and input files are under the [MIT license](LICENSE). EarthBound belongs to Nintendo and its other rights holders; the pictures are screenshots of it. This is an unofficial fan project.

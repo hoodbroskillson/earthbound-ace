@@ -1,0 +1,9 @@
+out/
+__pycache__/
+*.sfc
+*.smc
+*.srm
+*.SaveRAM
+*.State
+*.st
+*.zip
